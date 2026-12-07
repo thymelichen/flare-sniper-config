@@ -1,0 +1,7 @@
+{
+  "package": "flare-sniper-config",
+  "target": "Flare",
+  "version": "v3.3.8",
+  "arch": "x86_64",
+  "salt": "483d6d"
+}
